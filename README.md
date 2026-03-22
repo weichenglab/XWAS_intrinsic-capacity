@@ -1,0 +1,1 @@
+# XWAS_intrinsic-capacity
